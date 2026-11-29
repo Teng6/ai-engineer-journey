@@ -85,12 +85,13 @@ def chunk_pdf(path):
             location = f"{start_page}"
         else:
             location = f"{start_page} - {end_page}"
-        
+        image_pages = find_image_pages(path)
         chunks.append({
             "id": f"{file_name}-{i}",
             "text": text,
             "file": file_name,
             "location": location,
+            "has_image": chunk_has_image(start_page, end_page, image_pages)
         })
         
         return chunks
@@ -105,3 +106,17 @@ def read_pdf(path):
         full_text += page.extract_text() + "\n"
     
     return full_text, page_starts
+
+def find_image_pages(path):
+    pages = PdfReader(path)
+    images_page = []
+    for page_number, page in enumerate(pages.pages, 1):
+        if page.images:
+            images_page.append(page_number)
+    return images_page
+
+def chunk_has_image(start, end, image_pages):
+    for page in range(start, end + 1):
+        if page in image_pages:
+            return True
+    return False

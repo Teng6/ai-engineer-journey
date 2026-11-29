@@ -26,14 +26,14 @@ def build_message(question, chunks):
     parts = []
     for chunk in chunks:
         heading = f"{chunk['file']}-{chunk['location']}"
-        parts.append(f'({heading})\n{chunk['text']}')   
+        parts.append(f'({heading})\n{chunk["text"]}')   
     joined = "\n\n".join(parts)
     return f"Chunks:\n{joined}\n\nQuestion: {question}"
 
 def format_sources(chunks):
     lines = []
     for i, chunk in enumerate(chunks, 1):
-        lines.append(f'{i}. {chunk['file']}-{chunk['location']}\n"{chunk['text']}"')
+        lines.append(f'{i}. {chunk["file"]}-{chunk["location"]}\n"{chunk["text"]}"')
     
     return "\n".join(lines)
     
