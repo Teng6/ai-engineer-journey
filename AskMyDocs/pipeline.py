@@ -49,7 +49,7 @@ def load_file(path):
     return len(chunks)
 
 #Search for the similar top k
-def search(question, n=1):
+def search(question, n=3):
     embedded_question = embed([question])[0]
     collection = get_collection()
     results = collection.query(

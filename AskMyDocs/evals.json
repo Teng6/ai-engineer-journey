@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Why can big notes work better with this app than uploading them to a big AI?",
+    "file": "ask_my_docs_guide.md",
+    "location": "1. What it is",
+    "answer": "The app sends only the few right pieces, so the model has less noise."
+  },
+  {
+    "question": "What problem does the user have today when asking an AI?",
+    "file": "ask_my_docs_guide.md",
+    "location": "2. Who it is for",
+    "answer": "The answer is partly wrong, or uses the wrong method."
+  },
+  {
+    "question": "What types of documents will the app need to handle?",
+    "file": "ask_my_docs_guide.md",
+    "location": "3. Your documents",
+    "answer": "Presentations, studies, code, stories and passages."
+  },
+  {
+    "question": "What does the app do when Gemini returns a 429 error?",
+    "file": "ask_my_docs_guide.md",
+    "location": "4. Requirements (confirmed)",
+    "answer": "It retries 2 or 3 times, then shows a clear message."
+  },
+  {
+    "question": "What three things does every source show?",
+    "file": "ask_my_docs_guide.md",
+    "location": "4. Requirements (confirmed)",
+    "answer": "File name, page or heading, and the exact text used."
+  },
+  {
+    "question": "What does the app say if the notes do not have the answer?",
+    "file": "ask_my_docs_guide.md",
+    "location": "4. Requirements (confirmed)",
+    "answer": "not in your notes."
+  },
+  {
+    "question": "Why are online sources and MCP parked?",
+    "file": "ask_my_docs_guide.md",
+    "location": "5. Scope",
+    "answer": "Web sources bring in other methods. Web search is also an agent tool, not RAG."
+  },
+  {
+    "question": "Which features are saved for Version 2?",
+    "file": "ask_my_docs_guide.md",
+    "location": "5. Scope",
+    "answer": "Delete and replace files, model switching, web page, Word and slide files, reading images, going online."
+  },
+  {
+    "question": "What is the pass mark for the test?",
+    "file": "ask_my_docs_guide.md",
+    "location": "6. How we know it works",
+    "answer": "The right source for at least 18 of 20."
+  },
+  {
+    "question": "What can happen to formulas typed as text?",
+    "file": "ask_my_docs_guide.md",
+    "location": "7. Known risks",
+    "answer": "They can come out broken, like x2 for x squared."
+  },
+  {
+    "question": "What are the two separate jobs of the app?",
+    "file": "ask_my_docs_guide.md",
+    "location": "8. Design so far",
+    "answer": "Load and Ask."
+  },
+  {
+    "question": "Why does the rewrite step come before embedding?",
+    "file": "ask_my_docs_guide.md",
+    "location": "8. Design so far",
+    "answer": "A vague follow-up has no topic for the search to match."
+  },
+  {
+    "question": "Which step creates pipeline.py?",
+    "file": "ask_my_docs_guide.md",
+    "location": "9. Roadmap",
+    "answer": "Step 6."
+  },
+  {
+    "question": "Why is 5000 characters too big for a chunk?",
+    "file": "ask_my_docs_guide.md",
+    "location": "D1. How to cut text into pieces",
+    "answer": "It holds many topics and search gets blurry."
+  },
+  {
+    "question": "What happens if the overlap is too large?",
+    "file": "ask_my_docs_guide.md",
+    "location": "D1. How to cut text into pieces",
+    "answer": "Near-copies are returned and push out other useful pieces."
+  },
+  {
+    "question": "What does a chunk ID look like?",
+    "file": "ask_my_docs_guide.md",
+    "location": "D2. What is saved with each chunk",
+    "answer": "File name plus chunk number, like notes.pdf-0."
+  },
+  {
+    "question": "Why not use one collection per file?",
+    "file": "ask_my_docs_guide.md",
+    "location": "D3. One collection for all files",
+    "answer": "You would search many times and mix the results."
+  },
+  {
+    "question": "Ilang files usually ang nasa isang session?",
+    "file": "ask_my_docs_guide.md",
+    "location": "3. Your documents",
+    "answer": "Usually under 10, sometimes 20."
+  },
+  {
+    "question": "Bakit bawal ang None na value sa metadata?",
+    "file": "ask_my_docs_guide.md",
+    "location": "D2. What is saved with each chunk",
+    "answer": "Chroma metadata does not accept None."
+  },
+  {
+    "question": "Decided na ba kung anong Gemini model ang gagamitin?",
+    "file": "ask_my_docs_guide.md",
+    "location": "11. Open questions",
+    "answer": "Not decided yet. It is an open question."
+  }
+]
