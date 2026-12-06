@@ -78,12 +78,9 @@ def ask(question):
     
     
     if "not in your notes" in result.lower():
-        print(result)
         return result
     else:
         sources = format_sources(chunks)    
-        print(result)
-        print(sources)
         return result
     
 #Rewriting follow up questions
@@ -116,6 +113,7 @@ def chat():
             "question": full_question,
             "answer": answer,
         })
+        print(answer)
         
 def gemini_with_retry(system_prompt, message):
     for attempt in range(3):

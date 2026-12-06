@@ -31,14 +31,14 @@ def chunk_markdown(path):
         if line.startswith("```"):
             in_code = not in_code
         if line.startswith('#') and not in_code:
-            if text:
+            if text.strip():
                 chunks.append((heading, text))
                 
             heading = line.lstrip('#').strip()
             text = ""
         else:
             text += line + "\n"
-    if text:
+    if text.strip():
         chunks.append((heading, text))
     
     ## check if its longer than 1000
