@@ -1,0 +1,13 @@
+18:35:39 call 1: search_wikipedia {'query': 'Manila city Philippines'}
+18:35:40 call 2: search_wikipedia {'query': 'Cebu City Philippines'}
+18:35:41 call 3: search_wikipedia {'query': 'Davao City Philippines'}
+18:35:42 call 4: search_wikipedia {'query': 'Baguio city Philippines'}
+18:35:43 call 5: search_wikipedia {'query': 'Iloilo City Philippines'}
+18:35:45 call 6: search_wikipedia {'query': 'Zamboanga City Philippines'}
+18:35:49 call 7: save_note {'text': 'Manila, officially the City of Manila, is the capital and second-most populous city of the Philippines after Quezon City.', 'title': 'Manila'}
+18:35:49 call 8: save_note {'text': 'Cebu City, officially the City of Cebu, is a highly urbanized city in the Central Visayas region of the Philippines.', 'title': 'Cebu City'}
+18:35:49 call 9: save_note {'text': 'Davao City, officially the City of Davao, is a highly urbanized city in the Davao Region, Philippines.', 'title': 'Davao City'}
+18:35:49 call 10: save_note {'text': 'Baguio is a highly urbanized city and the regional center of the Cordillera Administrative Region, Philippines.', 'title': 'Baguio'}
+18:35:49 call 11: save_note {'title': 'Iloilo City', 'text': 'Iloilo City, officially the City of Iloilo, is a highly urbanized city in the Philippines.'}
+18:35:49 call 12: save_note {'title': 'Zamboanga City', 'text': 'Zamboanga City is a highly urbanized city in the Zamboanga Peninsula region of the Philippines.'}
+18:35:55 call 13: read_file {'path': 'C:\\Users\\HomePC\\Documents\\PythonTuts\\ai-engineer-journey\\.venv\\Lib\\site-packages\\google\\adk\\workflow\\_node_runner_utils.py'}
